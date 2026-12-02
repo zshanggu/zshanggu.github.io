@@ -2,6 +2,7 @@
 title: "Identifying Precursors to Failures in Robotic Lift-and-Place Tasks"
 collection: publications
 category: workshops
+published: false # workshop papers hidden from the site; remove this line to show again
 permalink: /publication/2025-Identifying-Precursors-to-Failures-in-Robotic-Lift-and-Place-Tasks
 excerpt: 'Failure Prediction'
 date: 2025-06-25

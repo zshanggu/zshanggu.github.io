@@ -2,6 +2,7 @@
 title: "Identification of Novel Classes for Improving Few-Shot Object Detection"
 collection: publications
 category: workshops
+published: false # workshop papers hidden from the site; remove this line to show again
 permalink: /publication/2023-Identification-of-Novel-Classes-for-Improving-Few-Shot-Object-Detection
 excerpt: 'Few-shot learning, object detection'
 date: 2023-12-25

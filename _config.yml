@@ -84,8 +84,8 @@ publication_category:
     title: 'Conference Papers' 
   manuscripts:
     title: 'Journal Articles'     
-  workshops:
-    title: 'Worshop Papers'
+  # workshops:
+  #   title: 'Workshop Papers'
   books:
     title: 'Books'
 
