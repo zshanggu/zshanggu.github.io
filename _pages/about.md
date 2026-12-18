@@ -8,24 +8,28 @@ redirect_from:
 ---
 
 
-I am a third-year Ph.D. student at [University of Southern California](https://www.bing.com/search?q=USC+CS&form=ANNTH1&refig=c437e57ddc8b41e78c5eb785a400f8ae&pc=U531). My advisor is [Daniel Seita](https://danielseita.github.io/), and I also work with [Mohammad Rostami](https://rostami-m.github.io/). Previously, I was a senior AI research engineer at [BOE Technology Group](https://www.boe.com/en). I obtained my Master's degree from University of Southern California, advised by [S. K. Gupta](https://sites.usc.edu/skgupta/). Before that, I completed my Bachelor's degree from the [University of Science and Technology Beijing](https://en.ustb.edu.cn/), advised by [Xinxiao Bian](http://en.me.ustb.edu.cn/Facult/2020-09-28/104.html).
+I am a third-year Ph.D. student in Computer Science at the [University of Southern California](https://www.cs.usc.edu/), advised by [Daniel Seita](https://danielseita.github.io/).
+
+Previously, I was an Applied Scientist Intern at Amazon Robotics, working with [Yesh Dattatreya](https://www.linkedin.com/in/yeshwantdattatreya/). Before starting my Ph.D., I was a Senior AI Research Engineer at [BOE Technology Group](https://www.boe.com/en). I have also worked closely with [Mohammad Rostami](https://openreview.net/profile?id=~Mohammad_Rostami1).
+
+I received my M.S. in Mechanical Engineering from the University of Southern California, advised by [S. K. Gupta](https://sites.usc.edu/skgupta/), and my B.E. in Mechanical Engineering from the [University of Science and Technology Beijing](https://en.ustb.edu.cn/), advised by [Xinxiao Bian](http://en.me.ustb.edu.cn/Facult/2020-09-28/104.html).
 
 Research Interests
 ------
-Currently:
 - Robotics
 - Computer Vision
-- Multi-modal
-- Foundation model
+- Machine Learning
 
+<!--
 Past:
-- AI for materials
-- AI for display
+- AI for Materials
+- AI for Displays
+-->
 
 
-Language
+<!-- Languages
 ------
 - Chinese (Mandarin, Cantonese)
 - English
 - Japanese (Beginner+)
-- Spanish (Beginner)
+- Spanish (Beginner) -->
