@@ -24,6 +24,7 @@ Work experience
 
 Intership experience
 ======
+* 05/2026-08/2026: Amazon Inc.
 * 07/2018-12/2018: Space Utilization Center, Chinese Academy of Sciences
 
 Publications
